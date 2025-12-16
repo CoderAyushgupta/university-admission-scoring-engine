@@ -1,0 +1,11 @@
+id,name,category,score10,score12,entrance
+101,Ayush,GEN,88,92,90
+102,Riya,OBC,85,90,86
+103,Manish,SC,78,82,79
+104,Sneha,ST,72,80,75
+105,Karan,GEN,91,94,89
+106,Anjali,OBC,87,88,85
+107,Rahul,SC,80,84,83
+108,Pooja,GEN,90,93,92
+109,Deepak,ST,70,75,72
+110,Shruti,OBC,89,91,88

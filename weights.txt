@@ -1,0 +1,17 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+import java.util.Map;
+
+class GeneralPolicy implements ScoringPolicy {
+   private Map<String, Double> weights;
+
+   public GeneralPolicy(Map<String, Double> var1) {
+      this.weights = var1;
+   }
+
+   public double computeScore(Applicant var1) {
+      return var1.getScore10() * (Double)this.weights.get("w10") + var1.getScore12() * (Double)this.weights.get("w12") + var1.getEntranceScore() * (Double)this.weights.get("went");
+   }
+}
+w10=0.2
+w12=0.3
+went=0.5
